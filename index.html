@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sample demo landing page for a fictional local home-services business. Built with vanilla HTML, CSS and JavaScript by Muhammad Ahtisham Irfan.">
+  <title>Noor Home Services — Sample Demo Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <p class="demo-banner" role="note">
+    Sample demo — “Noor Home Services” is a fictional business created to show
+    landing-page design and structure. It is not a real company.
+  </p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Noor Home Services, back to top">
+        <span class="logo-mark" aria-hidden="true">N</span>
+        <span>Noor Home Services</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="#contact">Request a callback</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: one clear promise, one clear next step -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Local home services, done properly</p>
+          <h1>Home repairs without the runaround.</h1>
+          <p class="lead">
+            Tell us what is broken, get a clear quote before work starts, and
+            have the job finished cleanly — with the price agreed up front.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Request a callback</a>
+            <a class="btn btn-ghost" href="#services">See services</a>
+          </div>
+          <ul class="hero-points">
+            <li>Quote agreed before work begins</li>
+            <li>Clean, tidy finish</li>
+            <li>Clear updates until the job is done</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-label="What happens after you contact us">
+          <h2>What happens next?</h2>
+          <ol class="steps">
+            <li><strong>Describe the problem</strong><span>Send the form below or call during opening hours.</span></li>
+            <li><strong>Get a clear quote</strong><span>We explain the work and the price before starting.</span></li>
+            <li><strong>Job done, area cleaned</strong><span>You check the result before you pay.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-title">What we can help with</h2>
+        <p class="section-intro">
+          Everyday home jobs, explained in plain language. If your problem is
+          not listed, ask — we will tell you honestly if it is outside our scope.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Plumbing</h3>
+            <p>Leaks, blocked drains, tap and valve replacement, and bathroom fittings.</p>
+            <a href="#contact">Ask about plumbing <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="card">
+            <h3>Electrical</h3>
+            <p>Fault finding, lights and sockets, ceiling fans, and safe small installations.</p>
+            <a href="#contact">Ask about electrical work <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="card">
+            <h3>AC service</h3>
+            <p>Routine cleaning and servicing, cooling problems, and basic repairs.</p>
+            <a href="#contact">Ask about AC service <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="card">
+            <h3>General repairs</h3>
+            <p>Doors, locks, mounting, sealing, and the small jobs that keep a home working.</p>
+            <a href="#contact">Ask about a repair <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">A simple, honest process</h2>
+        <div class="card-grid card-grid-3">
+          <article class="card">
+            <p class="card-number" aria-hidden="true">1</p>
+            <h3>Tell us the problem</h3>
+            <p>Use the contact form and describe what is happening. Photos help, but are not required.</p>
+          </article>
+          <article class="card">
+            <p class="card-number" aria-hidden="true">2</p>
+            <h3>Approve the quote</h3>
+            <p>You see the scope and price first. No work starts until you agree.</p>
+          </article>
+          <article class="card">
+            <p class="card-number" aria-hidden="true">3</p>
+            <h3>Check the result</h3>
+            <p>We tidy up, walk you through what was done, and only then take payment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About this demo</p>
+          <h2 id="about-title">Built to show what a good landing page does</h2>
+          <p>
+            This page is sample work by Muhammad Ahtisham Irfan, a front-end
+            developer who helps small businesses and agencies with clean, fast
+            websites. The business, name and services above are fictional and
+            are here only to demonstrate structure and design.
+          </p>
+          <p>
+            Notice what the page does: one clear promise at the top, services
+            in plain language, a simple process, and one obvious next step —
+            the contact form. No clutter, no pressure, fast on mobile.
+          </p>
+        </div>
+        <ul class="check-list">
+          <li>Mobile-first, responsive layout</li>
+          <li>Accessible headings, labels and focus states</li>
+          <li>No heavy frameworks — plain HTML, CSS and JavaScript</li>
+          <li>One primary call to action, repeated where it helps</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Request a callback</h2>
+          <p class="section-intro">
+            This is a demo form. It does not send your details anywhere —
+            submitting it only shows a confirmation message on this page.
+          </p>
+          <p>
+            Want a page like this for your own business?<br>
+            Email
+            <a href="mailto:ahtishamsoftwaredeveloper@gmail.com">ahtishamsoftwaredeveloper@gmail.com</a>
+            or find me on
+            <a href="https://www.fiverr.com/ahtisham_irfan" rel="noopener">Fiverr</a>.
+          </p>
+        </div>
+
+        <form class="contact-form" id="demo-form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="service">Service needed</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service…</option>
+              <option>Plumbing</option>
+              <option>Electrical</option>
+              <option>AC service</option>
+              <option>General repairs</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Describe the problem</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Send request (demo)</button>
+          <p class="form-note">Demo only — nothing is sent or stored.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Noor Home Services — fictional sample business.</p>
+      <p>
+        Demo built by Muhammad Ahtisham Irfan ·
+        <a href="https://github.com/muhammad-ahtisham-irfan" rel="noopener">GitHub</a> ·
+        <a href="https://www.fiverr.com/ahtisham_irfan" rel="noopener">Fiverr</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
